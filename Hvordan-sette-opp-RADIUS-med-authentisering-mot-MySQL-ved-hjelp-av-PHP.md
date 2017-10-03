@@ -1,1 +1,1 @@
-TODO
+URL: https://stackoverflow.com/questions/9542268/freeradius-and-php-auth-script
